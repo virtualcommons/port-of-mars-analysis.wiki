@@ -1,15 +1,27 @@
-# install dependencies
+# Data pipeline and workflow
 
-## RStudio installation
+## assemble data packages
+
+Currently documented in the [README](https://github.com/virtualcommons/port-of-mars-analysis/blob/main/README.md)
+
+## set up R execution environment
+
+1. [Download and install RStudio](https://posit.co/download/rstudio-desktop/)
+2. Install tidyverse via `install.packages("tidyverse", dependencies=TRUE)`
+3. follow steps in https://github.com/virtualcommons/port-of-mars-analysis/blob/main/README.md#running-the-workflow
 
 
 ### macos install
 
-https://posit.co/download/rstudio-desktop/
+use macports or homebrew to install R
 
-use macports to install R etc.
+### troubleshooting
 
-#### troubleshooting
+#### missing `assertthat` or `ragg` or other dependencies
+
+Upgrade RStudio to latest version fixed missing ragg dependency error in `install.packages("tidyverse")` invocation
+
+install.packages("assertthat")
 
 install.packages("tidyverse") fails on macos M2 chip at the moment
 
